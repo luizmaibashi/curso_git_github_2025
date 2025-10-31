@@ -6,3 +6,8 @@ esse arquivo contem comandos seundarios para git
 # Comandos mais genéricos
 
 - comandos estranhos
+
+# Mais comandos !!!
+
+jsdaisdjaijdas
+oisajdoiajdioasd
