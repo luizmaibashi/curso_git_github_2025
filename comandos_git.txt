@@ -1,18 +1,18 @@
-git init.            -> cria um repo git na pasta atual
-git status           -> mostra o status do trabalho (de cada arqu)
-git commit - m "msg" -> faz commit do que estava para ser comitado
-git add nome_arquivo -> adiciona arquivo para ser comitado  
-git log              -> mostra todos o hitorico de commit
+git init.                  -> cria um repo git na pasta atual
+git status                 -> mostra o status do trabalho (de cada arqu)
+git commit - m "msg"       -> faz commit do que estava para ser comitado
+git add nome_arquivo       -> adiciona arquivo para ser comitado  
+git log                    -> mostra todos o hitorico de commit
 
 
 ## FLUXO DE TRABALHO
-1 criar o diretório do projeto
+1 criar o diretório(pasta) do projeto
 2 Iniciar o git dentro odo diretório criado (git init .)
 3 edita ou cria arquivos
 4 git status
 5 git add nome arquivos
 6 git status
-7 git commit -m "mensagem"
+7 git commit -m "mensagem estranha"
 8 git status
 9 volta passo 3
 
