@@ -1,1 +1,8 @@
-esse arquivo contem comandos seundarios
+esse arquivo contem comandos seundarios para git
+
+-primeiro comando
+-segundo comando
+
+# Comandos mais genéricos
+
+- comandos estranhos
