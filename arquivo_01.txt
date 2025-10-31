@@ -1,2 +1,6 @@
 asijdiasjdaisd
+<<<<<<< HEAD
 aadadaa
+=======
+ asdisdasda
+
